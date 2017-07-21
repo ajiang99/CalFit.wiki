@@ -20,13 +20,13 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+The objective the app is to create a tool that juxtaposes meal planning and weekly financing. Many times, diet conscious people are concerned with planning meals to reach caloric and macro-nutritional goals while staying within a budget. The app is concerned with remedying that problem. 
 
 #### Audience
-[who is this app targeting?]
+The app is tarting people with dietary goals in mind. This audience would want to keep track of data such as caloric intake and macronutrient intake. The audience is intended for people with limited disposable income such as young adults, yet any user with monetary concerns would benefit from this app. 
 
 #### Experience
-[how will your users interact with this app?]
+The user would open the app and first create an account. During account creation, the app would record basic body information such as weight and height. The app can offer more advanced measurements such as waist size, neck size, etc. Afterwards, the app would ask for a fitness goal, whether it is losing weight, gaining muscle, or maintaining composition. After, the app would recommend macronutrient goals or offer the user to input their own goal. That completes the profile creation process. The user can then choose to complete a meal plan on a daily, weekly, or monthly basis. Now the user would begin filling in the meal plan via a virtual online grocery store. They are able to fill of plan of what to eat for the day and the app will just record the net caloric, macro-nutritional, and monetary sums. The app is just a tool that would help users more easily manage their budget. The app would have options to copy and paste meals plans to other days, weeks, and months if needed so users can chose how much to customize. 
 
 [Back to top ^](#)
 
@@ -35,10 +35,20 @@
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Welcome Screen
+* Login Screen
+* Loading Screen
+* Username and Password Creation Screen
+* Nutritional Goals Screen
+* Fitness Goals Screen
+* Monetary Goals Screen
+* Confirmation Screen
+* Calendar Screen
+* Meal Planning Screen
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Supermarket API
+* Nutritionix 
 
 #### Views, View Controllers, and other Classes
 * Views
